@@ -94,16 +94,24 @@ Web and SaaS development · Custom software · WordPress design · API integrati
 
 ## 📈 GitHub Activity
 
+| Contribution statistics | Count |
+|---|---:|
+| **Total contributions** | **8,091** |
+| Public contributions | 60 |
+| Private contributions (anonymized) | 8,031 |
+| Public repositories (excluding forks) | 12 |
+
+<sub>Snapshot checked on 4 December 2026. Contribution period returned by GitHub: 30 Nov 2025–4 Dec 2026 (Asia/Karachi). These are contribution counts, not lifetime commit totals.</sub>
+
 <p align="center">
-  <a href="https://github.com/shahmirerror?tab=overview">View my contribution calendar — public and anonymized private activity</a>
+  <a href="https://github.com/shahmirerror?tab=overview">View my live contribution calendar</a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shahmirerror&show_icons=true&theme=radical" alt="Public repository statistics" />
-  <img src="https://streak-stats.demolab.com/?user=shahmirerror&theme=radical&hide_border=false" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=shahmirerror&theme=radical&hide_border=false" alt="GitHub contribution streak including publicly shared private activity" />
 </p>
 
-> 🔐 Private contributions are enabled on my profile and appear as anonymized counts. Repository names and code remain private. The public repository stats card above does not include private repository statistics.
+> 🔐 Private activity is shared only as anonymized contribution counts. Repository names and code remain private.
 
 ---
 
