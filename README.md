@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://shahmirsindhu.com"><strong>Portfolio ↗</strong></a>
+  <a href="https://shahmirsindhudev.vercel.app"><strong>Portfolio ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/shahmir-sindhu"><strong>LinkedIn ↗</strong></a>
   &nbsp; · &nbsp;
@@ -132,7 +132,7 @@ Former Chairperson, ACM MAJU Student Chapter.
 
 <p align="center">
   <strong>Let's talk about what you're building.</strong><br><br>
-  <a href="https://shahmirsindhu.com">Portfolio</a>
+  <a href="https://shahmirsindhudev.vercel.app">Portfolio</a>
   &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/shahmir-sindhu">LinkedIn</a>
   &nbsp; / &nbsp;
