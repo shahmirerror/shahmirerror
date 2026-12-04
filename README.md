@@ -60,11 +60,17 @@ I'm a passionate full stack developer with over 6 years of experience building s
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shahmirerror&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=shahmirerror&theme=radical&hide_border=false" alt="GitHub Streak" />
+  <a href="https://github.com/shahmirerror?tab=overview">View my contribution calendar — public and shared private activity</a>
 </p>
 
-> ⚙️ Longest streak includes all GitHub pushes, PRs, issues, and commits — including private contributions (if enabled in settings).
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shahmirerror&show_icons=true&theme=radical" alt="Public repository statistics" />
+  <img src="https://streak-stats.demolab.com/?user=shahmirerror&theme=radical&hide_border=false" alt="GitHub contribution streak" />
+</p>
+
+> 🔐 The contribution calendar and streak use GitHub's visible contribution history. To include private activity as anonymized counts, enable **Private contributions** under **Contribution settings** on [my GitHub profile](https://github.com/shahmirerror). Repository names and code remain private.
+>
+> 📊 The public stats card covers public repository statistics. Private stars, repository details, and other private statistics require a separately authenticated stats instance.
 
 ---
 
