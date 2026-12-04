@@ -92,26 +92,19 @@ Web and SaaS development · Custom software · WordPress design · API integrati
 
 ---
 
-## 📈 GitHub Activity
+## GitHub activity
 
-| Contribution statistics | Count |
-|---|---:|
-| **Total contributions** | **8,091** |
-| Public contributions | 60 |
-| Private contributions (anonymized) | 8,031 |
-| Public repositories (excluding forks) | 12 |
+<a href="https://github.com/shahmirerror?tab=overview">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg">
+    <img src="./assets/github-activity-light.svg" width="880" alt="Contribution snapshot: 8,092 total, 8,031 private, 61 public, and 12 public repositories excluding forks. Checked 4 December 2026.">
+  </picture>
+</a>
 
-<sub>Snapshot checked on 4 December 2026. Contribution period returned by GitHub: 30 Nov 2025–4 Dec 2026 (Asia/Karachi). These are contribution counts, not lifetime commit totals.</sub>
+<sub>Snapshot · 4 December 2026 · Contribution period: 30 Nov 2025–4 Dec 2026 (Asia/Karachi). Private activity is anonymized. Counts are contributions, not lifetime commits.</sub>
 
-<p align="center">
-  <a href="https://github.com/shahmirerror?tab=overview">View my live contribution calendar</a>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shahmirerror&theme=radical&hide_border=false" alt="GitHub contribution streak including publicly shared private activity" />
-</p>
-
-> 🔐 Private activity is shared only as anonymized contribution counts. Repository names and code remain private.
+[Live contribution calendar ↗](https://github.com/shahmirerror?tab=overview)
 
 ---
 
