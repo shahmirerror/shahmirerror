@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-labelledby="title description">
+<title id="title">Shahmir Sindhu — full stack developer and technical leader</title>
+<desc id="description">Laravel, web platforms and cloud engineering. Based in Karachi, Pakistan.</desc>
+<style>text {font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;}</style>
+<rect x=".5" y=".5" width="879" height="279" rx="22" fill="#0d1117" stroke="#28313d"/>
+<path d="M36 42h24" stroke="#3ddcab" stroke-width="3" stroke-linecap="round"/>
+<text x="72" y="47" fill="#9ba9ba" font-size="14" letter-spacing="1.6">DEVELOPMENT · LEADERSHIP · COMMUNITY</text>
+<text x="32" y="126" fill="#f0f6fc" font-size="61" font-weight="700" letter-spacing="-2">Shahmir Sindhu</text>
+<text x="36" y="168" fill="#9ba9ba" font-size="23">Web platforms. APIs. Cloud engineering.</text>
+<circle cx="41" cy="232" r="4" fill="#3ddcab"/>
+<text x="56" y="237" fill="#9ba9ba" font-size="16">Karachi, Pakistan</text>
+<path d="M212 221v21" stroke="#28313d"/>
+<text x="232" y="237" fill="#9ba9ba" font-size="16">@shahmirerror</text>
+<rect x="664" y="70" width="140" height="140" rx="30" fill="#151b23" stroke="#28313d" transform="rotate(8 734 140)"/>
+<rect x="664" y="70" width="140" height="140" rx="30" fill="#0d1117" stroke="#28313d"/>
+<path d="m702 119-19 21 19 21m64-42 19 21-19 21m-24-48-16 54" fill="none" stroke="#3ddcab" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

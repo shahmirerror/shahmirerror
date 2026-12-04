@@ -1,96 +1,96 @@
-<h1 align="center">👋 Hi, I'm Shahmir Sindhu</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg">
+  <img src="./assets/profile-header-light.svg" width="880" alt="Shahmir Sindhu — full stack developer and technical leader. Web platforms, APIs and cloud engineering. Karachi, Pakistan.">
+</picture>
 
 <p align="center">
-  <strong>Full Stack Developer | Laravel | Cloud Engineering</strong><br/>
-  Development Team Lead @ Inspedium Corp.<br/>
-  Chairperson, ACM Karachi Professional Chapter
+  <a href="https://shahmirsindhu.com"><strong>Portfolio ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/shahmir-sindhu"><strong>LinkedIn ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.upwork.com/freelancers/~01dbbd300d9a61ce2a"><strong>Upwork ↗</strong></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shahmir-sindhu" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://www.upwork.com/freelancers/~01dbbd300d9a61ce2a" target="_blank">
-    <img src="https://img.shields.io/badge/Upwork-6fda44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork">
-  </a>
-  <a href="https://shahmirsindhu.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-shahmirsindhu.com-black?style=for-the-badge" alt="Portfolio">
-  </a>
-</p>
+## About
 
----
+I'm a full stack developer with over 6 years of experience building web platforms, APIs, and cloud deployment workflows. I work across Laravel, frontend development, WordPress, databases, and integrations—and enjoy helping developers grow.
 
-## 🚀 About Me
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>WORK</sub>
+      <h3>Development Team Lead</h3>
+      <p>Inspedium Corp.</p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>COMMUNITY</sub>
+      <h3>Chapter Chairperson</h3>
+      <p>ACM Karachi Professional Chapter</p>
+    </td>
+  </tr>
+</table>
 
-I'm a full stack developer based in Karachi, Pakistan, with over 6 years of experience building web platforms, APIs, and cloud deployment workflows.
+## Selected work
 
-💼 **Development Team Lead** at **Inspedium Corp.**  
-🤝 **Chairperson**, **ACM Karachi Professional Chapter**  
-🎓 **Former Chairperson**, **ACM MAJU Student Chapter**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>CLOUD PLATFORM · 2022</sub>
+      <h3>Inspedium Cloud</h3>
+      <p>Managed cloud app deployment across AWS, Azure, GCP, and more.</p>
+      <a href="https://inspedium.cloud">Explore platform ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>CLUB PLATFORM · 2020</sub>
+      <h3>GSDCP</h3>
+      <p>German Shepherd Dog Club platform.</p>
+      <a href="https://gsdcp.org">Visit website ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>E-COMMERCE · SEPTEMBER 2025</sub>
+      <h3>Mini Hues Official</h3>
+      <p>Shopify-based e-commerce store.</p>
+      <a href="https://minihuesofficial.com">Visit store ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>API INTEGRATION · JULY 2024</sub>
+      <h3>DeepL Translator</h3>
+      <p>Translation frontend using the DeepL API.</p>
+      <a href="https://github.com/shahmirerror/deepl-translator">View repository ↗</a>
+    </td>
+  </tr>
+</table>
 
-My work spans Laravel applications, frontend development, WordPress and Elementor, database development, and API integrations.
+<details>
+<summary><strong>More projects & project periods</strong></summary>
 
----
+<br>
 
-## 🧩 Projects & Platforms
-
-| Project | Period | Link |
+| Project | Period | Explore |
 |---|---|---|
-| **Dog Registration & Vaccination System** | October 2025 | [LinkedIn](https://www.linkedin.com/in/shahmir-sindhu/) |
-| **Corporate Development Partners** | September 2025 | [LinkedIn](https://www.linkedin.com/in/shahmir-sindhu/) |
-| **Mini Hues Official** | September 2025 | [minihuesofficial.com](https://minihuesofficial.com) |
-| **Ciel Press Digital** | August 2025 | [Live site](https://ciel-press-digital.vercel.app/) |
-| **DeepL Translator** | July 2024 | [Repository](https://github.com/shahmirerror/deepl-translator) |
-| **Inspedium Cloud** | January–December 2022 | [inspedium.cloud](https://inspedium.cloud) |
-| **Kennel Club of Pakistan** | January–July 2021 | [kennelclub.pk](https://kennelclub.pk) |
-| **GSDCP** | January–July 2020 | [gsdcp.org](https://gsdcp.org) |
-| **Jinnah League** | — | [LinkedIn](https://www.linkedin.com/in/shahmir-sindhu/) |
+| Dog Registration & Vaccination System | October 2025 | [LinkedIn](https://www.linkedin.com/in/shahmir-sindhu/) |
+| Corporate Development Partners | September 2025 | [LinkedIn](https://www.linkedin.com/in/shahmir-sindhu/) |
+| Ciel Press Digital | August 2025 | [Website ↗](https://ciel-press-digital.vercel.app/) |
+| Kennel Club of Pakistan | January–July 2021 | [Website ↗](https://kennelclub.pk) |
+| Jinnah League | — | [LinkedIn](https://www.linkedin.com/in/shahmir-sindhu/) |
 
----
+Featured project periods: Inspedium Cloud, January–December 2022; GSDCP, January–July 2020; Mini Hues Official, September 2025; DeepL Translator, July 2024.
 
-## 🛠️ Tech Stack
+</details>
 
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-F72C1F?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vue.js-42b883?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38b2ac?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
-  <img src="https://img.shields.io/badge/MySQL-F29111?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/AWS-232f3e?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Firebase-ffcb2b?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-</p>
+## Toolkit
 
----
+| Area | Technologies |
+|---|---|
+| **Backend & data** | PHP · Laravel · Node.js · MySQL |
+| **Frontend** | JavaScript · React · Vue.js · Tailwind CSS |
+| **Sites & commerce** | WordPress · Elementor · Shopify |
+| **Cloud & services** | AWS · Firebase · API integrations |
 
-## 💼 Services
-
-Web and SaaS development · Custom software · WordPress design · API integrations · Database development · Software testing · Project management
-
----
-
-## 🎓 Education & Community
-
-- **Muhammad Ali Jinnah University (MAJU)**
-- **ACM Karachi Professional Chapter** — Chairperson
-- **ACM MAJU Student Chapter** — Former Chairperson
-
-## 🏅 Certifications
-
-| Certification | Issuer | Issued |
-|---|---|---|
-| Problem Solving (Intermediate) | HackerRank | March 2024 |
-| SQL (Intermediate) | HackerRank | March 2024 |
-| Python (Basic) | HackerRank | April 2023 |
-| SQL (Basic) | HackerRank | April 2023 |
-
-**Languages:** English — full professional proficiency; Urdu — native or bilingual proficiency.
-
----
+**Services** — Web and SaaS development, custom software, WordPress design, database development, software testing, and project management.
 
 ## GitHub activity
 
@@ -102,29 +102,41 @@ Web and SaaS development · Custom software · WordPress design · API integrati
   </picture>
 </a>
 
-<sub>Snapshot · 4 December 2026 · Contribution period: 30 Nov 2025–4 Dec 2026 (Asia/Karachi). Private activity is anonymized. Counts are contributions, not lifetime commits.</sub>
+<sub>Snapshot · 4 December 2026 · Period: 30 Nov 2025–4 Dec 2026 (Asia/Karachi). Private activity is anonymized; these are contribution counts, not lifetime commits.</sub>
 
-[Live contribution calendar ↗](https://github.com/shahmirerror?tab=overview)
+[Explore the live contribution calendar ↗](https://github.com/shahmirerror?tab=overview)
+
+## Background
+
+**Muhammad Ali Jinnah University (MAJU)**  
+Former Chairperson, ACM MAJU Student Chapter.
+
+<details>
+<summary><strong>Certifications & languages</strong></summary>
+
+<br>
+
+| Certification | Issuer | Issued |
+|---|---|---|
+| Problem Solving (Intermediate) | HackerRank | March 2024 |
+| SQL (Intermediate) | HackerRank | March 2024 |
+| Python (Basic) | HackerRank | April 2023 |
+| SQL (Basic) | HackerRank | April 2023 |
+
+**English** — Full professional proficiency  
+**Urdu** — Native or bilingual proficiency
+
+</details>
 
 ---
 
-## 📬 Let’s Connect
+<p align="center">
+  <strong>Let's talk about what you're building.</strong><br><br>
+  <a href="https://shahmirsindhu.com">Portfolio</a>
+  &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/shahmir-sindhu">LinkedIn</a>
+  &nbsp; / &nbsp;
+  <a href="https://www.upwork.com/freelancers/~01dbbd300d9a61ce2a">Upwork</a>
+</p>
 
-- 🌐 Portfolio: [shahmirsindhu.com](https://shahmirsindhu.com)
-- 💼 Upwork: [Shahmir on Upwork](https://www.upwork.com/freelancers/~01dbbd300d9a61ce2a)
-- 💬 LinkedIn: [linkedin.com/in/shahmir-sindhu](https://www.linkedin.com/in/shahmir-sindhu)
-
----
-
-## 💡 Fun Fact
-
-> I enjoy building complex systems, working with DevOps automation, and mentoring developers.
-
----
-
-## 📌 Notes
-
-- Projects linked above are portfolio showcases; listing a project does not make its code open source.
-- Proprietary projects remain private.
-
-<sub>Updated 4 December 2026. Professional details and project listings: <a href="https://www.linkedin.com/in/shahmir-sindhu">LinkedIn</a>.</sub>
+<sub>Project work is shown for portfolio purposes; proprietary code remains private. Professional details and project listings: <a href="https://www.linkedin.com/in/shahmir-sindhu">LinkedIn</a>. Updated 4 December 2026.</sub>
