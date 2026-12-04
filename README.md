@@ -1,8 +1,9 @@
 <h1 align="center">👋 Hi, I'm Shahmir Sindhu</h1>
 
 <p align="center">
-  <strong>Full Stack Developer | Laravel Expert | Cloud Engineer</strong><br/>
-  Development Team Lead @ Inspedium Corporation · Current ACM Student Chapter Chairperson @ MAJU
+  <strong>Full Stack Developer | Laravel | Cloud Engineering</strong><br/>
+  Development Team Lead @ Inspedium Corp.<br/>
+  Chairperson, ACM Karachi Professional Chapter
 </p>
 
 <p align="center">
@@ -21,46 +22,80 @@
 
 ## 🚀 About Me
 
-I'm a passionate full stack developer with over 6 years of experience building scalable platforms, clean UIs, and API-driven architectures.
+I'm a full stack developer based in Karachi, Pakistan, with over 6 years of experience building web platforms, APIs, and cloud deployment workflows.
 
-💼 Currently leading development at **Inspedium Corporation**  
-🎓 Current ACM Student Chapter Chairperson @ **MAJU**  
-🧠 I love working on high-performance Laravel apps and cloud deployment workflows.
+💼 **Development Team Lead** at **Inspedium Corp.**  
+🤝 **Chairperson**, **ACM Karachi Professional Chapter**  
+🎓 **Former Chairperson**, **ACM MAJU Student Chapter**
+
+My work spans Laravel applications, frontend development, WordPress and Elementor, database development, and API integrations.
 
 ---
 
 ## 🧩 Projects & Platforms
 
-| Project              | Description                                                              | Link                                |
-|----------------------|--------------------------------------------------------------------------|-------------------------------------|
-| **GSDCP.org**        | Official German Shepherd Dog Club platform                               | [gsdcp.org](https://gsdcp.org)      |
-| **KennelClub.pk**    | National dog registry with pedigree lineage explorer                     | [kennelclub.pk](https://kennelclub.pk) |
-| **Inspedium.Cloud**  | Managed cloud app deployment across AWS, Azure, GCP, and more            | [inspedium.cloud](https://inspedium.cloud) |
-| **Ciel Press Digital**  | Fully responsive, high-performance marketing website            | [ciel-press-digital.vercel.app](https://ciel-press-digital.vercel.app/) |
-| **Mini Hues Official**  | Premium Shopify-based e-commerce store            | [minihuesofficial.com](https://minihuesofficial.com) |
-| **DeepL Translator** | Frontend for neural translation with DeepL API                           | [View Repo](https://github.com/shahmirerror/deepl-translator) |
+| Project | Period | Link |
+|---|---|---|
+| **Dog Registration & Vaccination System** | October 2025 | [LinkedIn](https://www.linkedin.com/in/shahmir-sindhu/) |
+| **Corporate Development Partners** | September 2025 | [LinkedIn](https://www.linkedin.com/in/shahmir-sindhu/) |
+| **Mini Hues Official** | September 2025 | [minihuesofficial.com](https://minihuesofficial.com) |
+| **Ciel Press Digital** | August 2025 | [Live site](https://ciel-press-digital.vercel.app/) |
+| **DeepL Translator** | July 2024 | [Repository](https://github.com/shahmirerror/deepl-translator) |
+| **Inspedium Cloud** | January–December 2022 | [inspedium.cloud](https://inspedium.cloud) |
+| **Kennel Club of Pakistan** | January–July 2021 | [kennelclub.pk](https://kennelclub.pk) |
+| **GSDCP** | January–July 2020 | [gsdcp.org](https://gsdcp.org) |
+| **Jinnah League** | — | [LinkedIn](https://www.linkedin.com/in/shahmir-sindhu/) |
 
 ---
 
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Laravel-F72C1F?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue.js-42b883?style=for-the-badge&logo=vue.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38b2ac?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-F29111?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232f3e?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-ffcb2b?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-F72C1F?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vue.js-42b883?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38b2ac?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
+  <img src="https://img.shields.io/badge/MySQL-F29111?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/AWS-232f3e?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Firebase-ffcb2b?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
 </p>
+
+---
+
+## 💼 Services
+
+Web and SaaS development · Custom software · WordPress design · API integrations · Database development · Software testing · Project management
+
+---
+
+## 🎓 Education & Community
+
+- **Muhammad Ali Jinnah University (MAJU)**
+- **ACM Karachi Professional Chapter** — Chairperson
+- **ACM MAJU Student Chapter** — Former Chairperson
+
+## 🏅 Certifications
+
+| Certification | Issuer | Issued |
+|---|---|---|
+| Problem Solving (Intermediate) | HackerRank | March 2024 |
+| SQL (Intermediate) | HackerRank | March 2024 |
+| Python (Basic) | HackerRank | April 2023 |
+| SQL (Basic) | HackerRank | April 2023 |
+
+**Languages:** English — full professional proficiency; Urdu — native or bilingual proficiency.
 
 ---
 
 ## 📈 GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/shahmirerror?tab=overview">View my contribution calendar — public and shared private activity</a>
+  <a href="https://github.com/shahmirerror?tab=overview">View my contribution calendar — public and anonymized private activity</a>
 </p>
 
 <p align="center">
@@ -68,9 +103,7 @@ I'm a passionate full stack developer with over 6 years of experience building s
   <img src="https://streak-stats.demolab.com/?user=shahmirerror&theme=radical&hide_border=false" alt="GitHub contribution streak" />
 </p>
 
-> 🔐 The contribution calendar and streak use GitHub's visible contribution history. To include private activity as anonymized counts, enable **Private contributions** under **Contribution settings** on [my GitHub profile](https://github.com/shahmirerror). Repository names and code remain private.
->
-> 📊 The public stats card covers public repository statistics. Private stars, repository details, and other private statistics require a separately authenticated stats instance.
+> 🔐 Private contributions are enabled on my profile and appear as anonymized counts. Repository names and code remain private. The public repository stats card above does not include private repository statistics.
 
 ---
 
@@ -84,13 +117,13 @@ I'm a passionate full stack developer with over 6 years of experience building s
 
 ## 💡 Fun Fact
 
-> I enjoy building complex systems, working with DevOps automation, and mentoring devs from scratch to scalable.
+> I enjoy building complex systems, working with DevOps automation, and mentoring developers.
 
 ---
 
 ## 📌 Notes
 
-- 🧩 All repositories linked above are for **showcase purposes only**.
-- 🔐 Proprietary projects are not open source.
+- Projects linked above are portfolio showcases; listing a project does not make its code open source.
+- Proprietary projects remain private.
 
----
+<sub>Updated 4 December 2026. Professional details and project listings: <a href="https://www.linkedin.com/in/shahmir-sindhu">LinkedIn</a>.</sub>
