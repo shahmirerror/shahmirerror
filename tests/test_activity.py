@@ -3,6 +3,7 @@ import importlib.util
 from pathlib import Path
 import shutil
 import tempfile
+import re
 import unittest
 import xml.etree.ElementTree as ET
 
@@ -48,6 +49,19 @@ class ActivityTests(unittest.TestCase):
         self.assertTrue(text.endswith("<!-- ACTIVITY:END -->\nProfessional text after.\n"))
         self.assertIn("30 Nov 2025–6 Dec 2026",text)
         self.assertIn("hourly",text)
+
+    def test_image_urls_refresh_for_new_content_in_both_themes(self):
+        def image_urls():
+            return re.findall(r'(?:src|srcset)="([^"]+)"',(self.root/"README.md").read_text())
+        activity.update(self.root,payload(),checked_at=NOW)
+        original=image_urls()
+        self.assertEqual(len(original),3)
+        self.assertTrue(all('?v=' in value for value in original))
+        self.assertEqual(original[1],original[2])
+        activity.update(self.root,payload(),checked_at=NOW)
+        self.assertEqual(image_urls(),original)
+        activity.update(self.root,payload(total=8111),checked_at=NOW)
+        self.assertTrue(all(a!=b for a,b in zip(original,image_urls())))
 
     def test_api_error_retains_all_existing_files(self):
         activity.update(self.root,payload(),checked_at=NOW)
