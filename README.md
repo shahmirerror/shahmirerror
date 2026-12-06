@@ -94,17 +94,19 @@ Featured project periods: Inspedium Cloud, January–December 2022; GSDCP, Janua
 
 ## GitHub activity
 
+<!-- ACTIVITY:START -->
 <a href="https://github.com/shahmirerror?tab=overview">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg">
-    <img src="./assets/github-activity-light.svg" width="880" alt="Contribution snapshot: 8,092 total, 8,031 private, 61 public, and 12 public repositories excluding forks. Checked 4 December 2026.">
+    <img src="./assets/github-activity-light.svg" width="880" alt="Updated 6 Dec 2026 14:06 PKT. 8,110 total contributions: 8,035 restricted and 75 visible to the refresh token. 13 public repositories excluding forks. GitHub reporting period: 30 Nov 2025–6 Dec 2026 (Asia/Karachi). Not lifetime commit totals.">
   </picture>
 </a>
 
-<sub>Snapshot · 4 December 2026 · Period: 30 Nov 2025–4 Dec 2026 (Asia/Karachi). Private activity is anonymized; these are contribution counts, not lifetime commits.</sub>
+<sub>Auto-refresh: hourly, subject to GitHub Actions availability. Last successful refresh: 6 Dec 2026 14:06 PKT. GitHub reporting period: 30 Nov 2025–6 Dec 2026 (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
 
-[Explore the live contribution calendar ↗](https://github.com/shahmirerror?tab=overview)
+[Explore the live contribution calendar ↗](https://github.com/shahmirerror?tab=overview) · [Refresh details](docs/activity-refresh.md)
+<!-- ACTIVITY:END -->
 
 ## Background
 
