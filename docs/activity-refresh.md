@@ -10,6 +10,9 @@ alt text, reporting dates and `assets/github-activity.json`. The displayed last-
 uses Asia/Karachi (UTC+05:00). The last successful snapshot remains if the API or schema fails;
 a failure is visible in Actions rather than replaced with invented zeroes. The rest of the
 README, professional details and header assets are outside the generator's managed block.
+Each card reference includes a version derived from its SVG content, including both
+`picture` sources and the fallback image. Changed card contents therefore get new URLs
+instead of reusing a cached image of an older snapshot.
 
 ## What the numbers mean
 

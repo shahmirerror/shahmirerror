@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 from datetime import datetime, timedelta, timezone
 import html
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -103,12 +104,18 @@ def render(data, root):
     for theme in ("light", "dark"):
         name = f"github-activity-{theme}.svg"
         outputs["assets/"+name] = Template((root/"templates"/name).read_text(encoding="utf-8")).substitute(values)
+    # GitHub/browser image proxies can keep an older SVG under the same URL.
+    # Change the URL when its rendered content changes, for both picture sources
+    # as well as the fallback image; unchanged content keeps a stable URL.
+    images = {theme: "./assets/github-activity-"+theme+".svg?v="+
+              hashlib.sha256(outputs["assets/github-activity-"+theme+".svg"].encode()).hexdigest()[:16]
+              for theme in ("light", "dark")}
     user = data["username"]
     block = f'''<a href="https://github.com/{user}?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg">
-    <img src="./assets/github-activity-light.svg" width="880" alt="{html.escape(description, quote=True)}">
+    <source media="(prefers-color-scheme: dark)" srcset="{images['dark']}">
+    <source media="(prefers-color-scheme: light)" srcset="{images['light']}">
+    <img src="{images['light']}" width="880" alt="{html.escape(description, quote=True)}">
   </picture>
 </a>
 
