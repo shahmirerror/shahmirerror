@@ -119,7 +119,7 @@ def render(data, root):
   </picture>
 </a>
 
-<sub>Auto-refresh: hourly, subject to GitHub Actions availability. Last successful refresh: {updated}. GitHub reporting period: {period} (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
+<sub>Auto-refresh: hourly through a Codex scheduled task. Last successful refresh: {updated}. GitHub reporting period: {period} (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
 
 [Explore the live contribution calendar ↗](https://github.com/{user}?tab=overview) · [Refresh details](docs/activity-refresh.md)'''
     readme = (root/"README.md").read_text(encoding="utf-8")
