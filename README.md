@@ -97,13 +97,13 @@ Featured project periods: Inspedium Cloud, January–December 2022; GSDCP, Janua
 <!-- ACTIVITY:START -->
 <a href="https://github.com/shahmirerror?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg?v=f89c82923ed3e367">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg?v=1c1ac236e0772e51">
-    <img src="./assets/github-activity-light.svg?v=1c1ac236e0772e51" width="880" alt="Updated 7 Dec 2026 07:17 PKT. 7,071 total contributions: 6,985 restricted and 86 visible to the refresh token. 13 public repositories excluding forks. GitHub reporting period: 7 Dec 2025–7 Dec 2026 (Asia/Karachi). Not lifetime commit totals.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg?v=1e7fcc5de71b7e57">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg?v=a29b8bbb649815ce">
+    <img src="./assets/github-activity-light.svg?v=a29b8bbb649815ce" width="880" alt="Updated 7 Dec 2026 08:14 PKT. 7,071 total contributions: 6,985 restricted and 86 visible to the refresh token. 13 public repositories excluding forks. GitHub reporting period: 7 Dec 2025–7 Dec 2026 (Asia/Karachi). Not lifetime commit totals.">
   </picture>
 </a>
 
-<sub>Auto-refresh: hourly through a Codex scheduled task. Last successful refresh: 7 Dec 2026 07:17 PKT. GitHub reporting period: 7 Dec 2025–7 Dec 2026 (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
+<sub>Auto-refresh: hourly through a Codex scheduled task. Last successful refresh: 7 Dec 2026 08:14 PKT. GitHub reporting period: 7 Dec 2025–7 Dec 2026 (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
 
 [Explore the live contribution calendar ↗](https://github.com/shahmirerror?tab=overview) · [Refresh details](docs/activity-refresh.md)
 <!-- ACTIVITY:END -->
