@@ -31,6 +31,41 @@ I'm a full stack developer with over 6 years of experience building web platform
   </tr>
 </table>
 
+## Public projects
+
+Public source repositories for business applications and creative workflow tools.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>INVOICING · LARAVEL / FILAMENT</sub>
+      <h3>Billcraft</h3>
+      <p>Self-hostable invoicing with client management, queued PDF generation, object storage, and invoice email delivery.</p>
+      <a href="https://github.com/shahmirerror/billcraft">View source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>ASSET MANAGEMENT · LARAVEL / REACT</sub>
+      <h3>Assetharbor</h3>
+      <p>Track equipment, locations, and handovers with QR labels, PDF exports, and Microsoft Entra ID sign-in.</p>
+      <a href="https://github.com/shahmirerror/assetharbor">View source ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>CRM · LARAVEL / FILAMENT</sub>
+      <h3>Clientlane</h3>
+      <p>Manage contacts, leads, deals, and tasks with role-based access, public forms, REST APIs, and reporting.</p>
+      <a href="https://github.com/shahmirerror/clientlane">View source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>CODEX SKILL · PYTHON</sub>
+      <h3>Campaign Patch</h3>
+      <p>Find stale campaign details, revise supported sources, and rebuild mapped exports with before-and-after review reports.</p>
+      <a href="https://github.com/shahmirerror/campaign-patch">View source &amp; demos ↗</a>
+    </td>
+  </tr>
+</table>
+
 ## Selected work
 
 <table>
@@ -97,13 +132,13 @@ Featured project periods: Inspedium Cloud, January–December 2022; GSDCP, Janua
 <!-- ACTIVITY:START -->
 <a href="https://github.com/shahmirerror?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg?v=1b3e37f14196adaf">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg?v=7c838f3d244d474e">
-    <img src="./assets/github-activity-light.svg?v=7c838f3d244d474e" width="880" alt="Updated 7 Dec 2026 22:12 PKT. 7,071 total contributions: 6,985 restricted and 86 visible to the refresh token. 13 public repositories excluding forks. GitHub reporting period: 7 Dec 2025–7 Dec 2026 (Asia/Karachi). Not lifetime commit totals.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg?v=3544614471b806e8">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg?v=c874ad49b2e025c0">
+    <img src="./assets/github-activity-light.svg?v=c874ad49b2e025c0" width="880" alt="Updated 7 Dec 2026 23:02 PKT. 7,111 total contributions: 6,581 restricted and 530 visible to the refresh token. 16 public repositories excluding forks. GitHub reporting period: 7 Dec 2025–7 Dec 2026 (Asia/Karachi). Not lifetime commit totals.">
   </picture>
 </a>
 
-<sub>Auto-refresh: hourly through a Codex scheduled task. Last successful refresh: 7 Dec 2026 22:12 PKT. GitHub reporting period: 7 Dec 2025–7 Dec 2026 (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
+<sub>Auto-refresh: hourly through a Codex scheduled task. Last successful refresh: 7 Dec 2026 23:02 PKT. GitHub reporting period: 7 Dec 2025–7 Dec 2026 (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
 
 [Explore the live contribution calendar ↗](https://github.com/shahmirerror?tab=overview) · [Refresh details](docs/activity-refresh.md)
 <!-- ACTIVITY:END -->
@@ -141,4 +176,4 @@ Former Chairperson, ACM MAJU Student Chapter.
   <a href="https://www.upwork.com/freelancers/~01dbbd300d9a61ce2a">Upwork</a>
 </p>
 
-<sub>Project work is shown for portfolio purposes; proprietary code remains private. Professional details and project listings: <a href="https://www.linkedin.com/in/shahmir-sindhu">LinkedIn</a>. Updated 4 December 2026.</sub>
+<sub>Public projects link to source repositories; client work is shown for portfolio purposes, with proprietary code kept private. Professional details and project listings: <a href="https://www.linkedin.com/in/shahmir-sindhu">LinkedIn</a>. Updated 7 December 2026.</sub>
