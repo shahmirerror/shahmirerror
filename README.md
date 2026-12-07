@@ -145,8 +145,15 @@ Featured project periods: Inspedium Cloud, January–December 2022; GSDCP, Janua
 
 ## Background
 
-**Muhammad Ali Jinnah University (MAJU)**  
+**Bachelor’s in Computer Science · 2022–2026**  
+Muhammad Ali Jinnah University (MAJU)  
 Former Chairperson, ACM MAJU Student Chapter.
+
+**A Levels**  
+Private Candidate
+
+**O Levels**  
+St. Patrick’s High School, Karachi
 
 <details>
 <summary><strong>Certifications & languages</strong></summary>
