@@ -132,13 +132,13 @@ Featured project periods: Inspedium Cloud, January–December 2022; GSDCP, Janua
 <!-- ACTIVITY:START -->
 <a href="https://github.com/shahmirerror?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg?v=ba01a66f678d6097">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg?v=5033a00be7561aec">
-    <img src="./assets/github-activity-light.svg?v=5033a00be7561aec" width="880" alt="Updated 14 Dec 2026 03:14 PKT. 15,854 total contributions: 15,308 restricted and 546 visible to the refresh token. 16 public repositories excluding forks. GitHub reporting period: 14 Dec 2025–14 Dec 2026 (Asia/Karachi). Not lifetime commit totals.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg?v=924881d06431d813">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg?v=af40502781093b32">
+    <img src="./assets/github-activity-light.svg?v=af40502781093b32" width="880" alt="Updated 14 Dec 2026 04:18 PKT. 15,854 total contributions: 15,308 restricted and 546 visible to the refresh token. 16 public repositories excluding forks. GitHub reporting period: 14 Dec 2025–14 Dec 2026 (Asia/Karachi). Not lifetime commit totals.">
   </picture>
 </a>
 
-<sub>Auto-refresh: hourly through a Codex scheduled task. Last successful refresh: 14 Dec 2026 03:14 PKT. GitHub reporting period: 14 Dec 2025–14 Dec 2026 (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
+<sub>Auto-refresh: hourly through a Codex scheduled task. Last successful refresh: 14 Dec 2026 04:18 PKT. GitHub reporting period: 14 Dec 2025–14 Dec 2026 (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
 
 [Explore the live contribution calendar ↗](https://github.com/shahmirerror?tab=overview) · [Refresh details](docs/activity-refresh.md)
 <!-- ACTIVITY:END -->
