@@ -5,6 +5,7 @@
 </picture>
 
 <p align="center">
+  [![shahmirerror on GitRanks: contrib rank #126,764 · top 4%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions)](https://gitranks.com/profile/shahmirerror)
   <a href="https://shahmirsindhudev.vercel.app"><strong>Portfolio ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/shahmir-sindhu"><strong>LinkedIn ↗</strong></a>
