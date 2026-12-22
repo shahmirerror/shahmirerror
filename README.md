@@ -4,7 +4,7 @@
   <img src="./assets/profile-header-light.svg" width="880" alt="Shahmir Sindhu — full stack developer and technical leader. Web platforms, APIs and cloud engineering. Karachi, Pakistan.">
 </picture>
 
-[![shahmirerror on GitRanks: contrib rank #270 in Pakistan · top 5%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&scope=country)](https://gitranks.com/profile/shahmirerror/country) [![shahmirerror on GitRanks: contrib rank #125,068 Globally · top 4%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&label=global+contrib+rank)](https://gitranks.com/profile/shahmirerror)
+[![shahmirerror on GitRanks: contrib rank #270 in Pakistan · top 5%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&scope=country)](https://gitranks.com/profile/shahmirerror/country) [![shahmirerror on GitRanks: contrib rank #125,068 Globally · top 4%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&label=global+contrib+rank)](https://gitranks.com/profile/shahmirerror) [![shahmirerror on GitRanks: gitranks level Master · level 4 of 5](https://gitranks.com/badge/user/shahmirerror/tier.svg?by=contributions&extra=level&label=gitranks+level)](https://gitranks.com/profile/shahmirerror)
 
 <p align="center">
   <a href="https://shahmirsindhudev.vercel.app"><strong>Portfolio ↗</strong></a>
