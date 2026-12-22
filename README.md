@@ -4,11 +4,7 @@
   <img src="./assets/profile-header-light.svg" width="880" alt="Shahmir Sindhu — full stack developer and technical leader. Web platforms, APIs and cloud engineering. Karachi, Pakistan.">
 </picture>
 
-<p align="center">
-[![shahmirerror on GitRanks: contrib rank #270 in Pakistan · top 5%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&scope=country)](https://gitranks.com/profile/shahmirerror/country)
-
-[![shahmirerror on GitRanks: contrib rank #125,068 Globally · top 4%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&label=contrib+rank+global)](https://gitranks.com/profile/shahmirerror)
-</p>
+[![shahmirerror on GitRanks: contrib rank #270 in Pakistan · top 5%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&scope=country)](https://gitranks.com/profile/shahmirerror/country) [![shahmirerror on GitRanks: contrib rank #125,068 Globally · top 4%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&label=global+contrib+rank)](https://gitranks.com/profile/shahmirerror)
 
 <p align="center">
   <a href="https://shahmirsindhudev.vercel.app"><strong>Portfolio ↗</strong></a>
@@ -138,13 +134,13 @@ Featured project periods: Inspedium Cloud, January–December 2022; GSDCP, Janua
 <!-- ACTIVITY:START -->
 <a href="https://github.com/shahmirerror?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg?v=d21565e0cddb8a78">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg?v=17177c345c170321">
-    <img src="./assets/github-activity-light.svg?v=17177c345c170321" width="880" alt="Updated 22 Dec 2026 18:21 PKT. 15,960 total contributions: 15,441 restricted and 519 visible to the refresh token. 16 public repositories excluding forks. GitHub reporting period: 21 Dec 2025–22 Dec 2026 (Asia/Karachi). Not lifetime commit totals.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg?v=8015319c15da623a">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg?v=9659d5d92a95019a">
+    <img src="./assets/github-activity-light.svg?v=9659d5d92a95019a" width="880" alt="Updated 22 Dec 2026 17:18 PKT. 15,955 total contributions: 15,441 restricted and 514 visible to the refresh token. 15 public repositories excluding forks. GitHub reporting period: 21 Dec 2025–22 Dec 2026 (Asia/Karachi). Not lifetime commit totals.">
   </picture>
 </a>
 
-<sub>Auto-refresh: hourly through a Codex scheduled task. Last successful refresh: 22 Dec 2026 18:21 PKT. GitHub reporting period: 21 Dec 2025–22 Dec 2026 (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
+<sub>Auto-refresh: hourly through a Codex scheduled task. Last successful refresh: 22 Dec 2026 17:18 PKT. GitHub reporting period: 21 Dec 2025–22 Dec 2026 (Asia/Karachi). Private/restricted counts are anonymized; visible counts reflect the refresh token's access. These are contributions, not lifetime commits.</sub>
 
 [Explore the live contribution calendar ↗](https://github.com/shahmirerror?tab=overview) · [Refresh details](docs/activity-refresh.md)
 <!-- ACTIVITY:END -->
