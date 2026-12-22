@@ -6,6 +6,8 @@
 
 [![shahmirerror on GitRanks: contrib rank #270 in Pakistan · top 5%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&scope=country)](https://gitranks.com/profile/shahmirerror/country)
 
+[![shahmirerror on GitRanks: contrib rank global #125,068 · top 4%](https://gitranks.com/badge/user/shahmirerror/rank.svg?by=contributions&label=contrib+rank+global)](https://gitranks.com/profile/shahmirerror)
+
 <p align="center">
   <a href="https://shahmirsindhudev.vercel.app"><strong>Portfolio ↗</strong></a>
   &nbsp; · &nbsp;
