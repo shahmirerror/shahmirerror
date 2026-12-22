@@ -35,6 +35,8 @@ I'm a full stack developer with over 6 years of experience building web platform
 
 ## Public projects
 
+**[The 81-guest test](https://freelance-client-acquisition.vercel.app/?src=github_profile)** · Try a one-minute website audit for freelance developers. [Source and free exercises](https://github.com/shahmirerror/freelance-client-acquisition)
+
 Public source repositories for business applications and creative workflow tools.
 
 <table>
