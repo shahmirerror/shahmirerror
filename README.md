@@ -16,7 +16,7 @@
 
 ## About
 
-I'm a full stack developer with over 6 years of experience building web platforms, APIs, and cloud deployment workflows. I work across Laravel, frontend development, WordPress, databases, and integrations—and enjoy helping developers grow.
+I'm a full stack developer with over 7 years of experience building web platforms, APIs, and cloud deployment workflows. I work across Laravel, frontend development, WordPress, databases, and integrations—and enjoy helping developers grow.
 
 <table>
   <tr>
