@@ -33,6 +33,10 @@ I'm a full stack developer with over 7 years of experience building web platform
   </tr>
 </table>
 
+## Recognition
+
+Placed in the **top 100** in the **Kevin O'Leary Emergent Competition**.
+
 ## Public projects
 
 **[The 81-guest test](https://freelance-client-acquisition.vercel.app/?src=github_profile)** · Try a one-minute website audit for freelance developers. [Source and free exercises](https://github.com/shahmirerror/freelance-client-acquisition)
